@@ -7,29 +7,19 @@ Setting: Uncharted Territories, Tormented Space, Peacekeeper Territories, Scarra
 
 **Major Empires**
 * Peacekeepers
-
-** Peacekeeper Tributaries
-
-*** Hynerian Empire
-
-*** Devlian Seek
-
-** Peacekeeper Vassals
-
-*** Pilot Elders 
-
-*** Liantics
-
++ Peacekeeper Tributaries
+- Hynerian Empire
+- Devlian Seek
++ Peacekeeper Vassals
+- Pilots Elder Council
+- Liantics
 * Sebacean Breakaway Colonies
-
-**Litigara
-
++ Sebacean Breakaway Colonies Vassals
+- Litigara
 * Scarran Imperium
-
-** Kalish (Vassals of Scarran Imperium)
-
-** Charrids (Vassals of Scarran Imperium)
-
++ Scarran Imperium Vassals
+- Kalish (Vassals of Scarran Imperium)
+- Charrids (Vassals of Scarran Imperium)
 * The Establishment of the Nebari
 
 **Minor Empires**
