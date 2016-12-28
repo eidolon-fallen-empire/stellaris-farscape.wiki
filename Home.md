@@ -1,4 +1,4 @@
-Welcome to the stellaris-farscape wiki!
+# Farscape: Uncharted Territories, a Stellaris Mod
 
 ![Scarran preview](http://i.imgur.com/H85quZz.png)
 
