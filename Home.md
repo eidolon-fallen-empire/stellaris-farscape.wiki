@@ -5,6 +5,56 @@
 Time-Line: pre-Crichton
 Setting: Uncharted Territories, Tormented Space, Peacekeeper Territories, Scarran Imperium, Nebari Establishment
 
+{| class="wikitable"
+|-
+! **Empire**
+! **Vassals**
+! **Tributaries**
+| -
+| **Peacekeepers**
+| Pilots Elder Council
+| Hynerian Empire
+|-
+| 
+| Liantics
+| Delvian Seek
+| -
+| **Sebacean Breakaway Colonies**
+| Litigara
+|
+| -
+| **Scarran Imperium**
+| Kalish
+|
+| -
+|
+| Charrids
+|
+| -
+| **The Establishment of the Nebari**
+|
+|
+| -
+| Luxans
+| -
+| Ilanics
+| -
+| Interions
+| -
+| Venek Horde
+| - 
+| Zeneta
+|
+| Zenetan Pirates
+| -
+| Consortium of Trao
+| -
+| Sheyang Raiders
+| -
+| Scorvian
+|}
+
+
 **Major Empires**
 +Peacekeepers
 ++ Peacekeeper Tributaries
