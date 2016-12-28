@@ -1,5 +1,7 @@
 Welcome to the stellaris-farscape wiki!
 
+![Scarran preview](http://i.imgur.com/H85quZz.png)
+
 Time-Line: pre-Crichton
 Setting: Uncharted Territories, Tormented Space, Peacekeeper Territories, Scarran Imperium, Nebari Establishment
 
