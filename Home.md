@@ -8,28 +8,32 @@ Setting: Uncharted Territories, Tormented Space, Peacekeeper Territories, Scarra
 
 ### Major Empires
 
-**Peacekeepers**
-* Tributaries: Hynerian Empire, Devlian Seek
-* Vassals: Pilots Elder Council, Liantics
+**Peacekeepers** (Continental)
+* Tributaries: Liantics (Desert)
+* Vassals: Pilots Elder Council (Alpine), Delvian Seek (Continental)
  
-**Sebacean Breakaway Colonies**
-* Vassals: Litigara
+**Sebacean Breakaway Colonies** (Continental)
+* Vassals: Litigara (Continental)
 
-**Scarran Imperium**
-* Vassals: Kalish, Charrids
+**Scarran Imperium** (Desert)
+* Vassals: Kalish (Continental), Charrid Autocracy (Tropical)
 
-**The Establishment of the Nebari**
+**Nebari Establishment** (Arid)
+
+**Hynerian Empire** (Ocean)
+
+**Consortium of Trao** (Arctic)
+
+**Luxan Shan'ska** (Tropical)
 
 ### Minor Empires
 
-* Luxans
-* Ilanics
-* Interions
-* Venek Horde
-* Zenetan Pirates
-* Consortium of Trao
-* Sheyang Raiders
-* Scorvian
+* Ilanics (Tropical)
+* Interions (Continental)
+* Venek Horde (Savanah)
+* Zenetan Pirates (Arid)
+* Sheyang Raiders (Tropical)
+* Scorvian 
 
 ### Fallen Empires
 
